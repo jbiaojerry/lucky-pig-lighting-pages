@@ -1,0 +1,79 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lucky Pig Lighting 技术支持</title><style>body{margin:0;color:#202427;background:#faf9f6;font:16px/1.75 system-ui,sans-serif}main,nav{max-width:880px;margin:auto;padding:16px 24px}nav{border-bottom:1px solid #ddd}nav a+a{margin-left:18px}a{color:#005ca8}h1,h2{line-height:1.35}table{width:100%;border-collapse:collapse}th,td{border:1px solid #ddd;padding:8px;vertical-align:top}code{overflow-wrap:anywhere}</style><nav aria-label="文档导航"><a href="/lucky-pig-lighting-pages/support/">技术支持</a><a href="/lucky-pig-lighting-pages/privacy/">隐私政策</a></nav><main><h1 id="lucky-pig-lighting-技术支持">Lucky Pig Lighting 技术支持</h1>
+<p>Lucky Pig Lighting 是兼容蓝牙低功耗（BLE）LED
+灯带的控制工具，可用于居家氛围照明、桌面布置和聚会灯光。App
+需要搭配兼容的灯带和控制器使用，App 本身不包含硬件。</p>
+<h2 id="兼容设备">兼容设备</h2>
+<p>当前版本支持项目已适配的部分 LEDMAX／LEDDMX
+控制器，以及使用已适配宝莲灯协议的部分控制器。设备名称相同也可能使用不同固件或协议。是否可用以
+App
+实际连接和识别结果为准。专属光效、板载麦克风、线序设置等功能随设备而异。</p>
+<h2 id="初次连接">初次连接</h2>
+<ol type="1">
+<li>给控制器和灯带通电，在 iPhone「设置」中打开蓝牙。</li>
+<li>打开 Lucky Pig
+Lighting，点左上角「扫一扫」，按系统提示允许蓝牙访问。</li>
+<li>从附近设备中选择你的控制器。已有本 App
+生成的设备二维码时，也可以扫码查找设备；扫码需要相机权限。</li>
+<li>连接后先在「调色」里选一种颜色，确认灯带响应。手动连接 LEDMAX
+时，App 会按默认行为开灯并发送红色。</li>
+<li>App 记住上次成功手动连接的
+LEDMAX。下次启动时会尝试重连，成功后恢复最近保存的界面状态；重连本身不发送开灯或红色命令。要取消下次自动重连，可在「扫一扫」的已连接设备区域点「断开」。</li>
+</ol>
+<h2 id="常用功能">常用功能</h2>
+<table>
+<thead>
+<tr>
+<th>功能</th>
+<th>操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>调色</td>
+<td>在「调色」选择彩色、色温或灰阶，调节亮度。开关灯使用页面上的电源开关。</td>
+</tr>
+<tr>
+<td>光效</td>
+<td>在「模式」选择内置光效，调节速度和亮度，也可启用自动切换。</td>
+</tr>
+<tr>
+<td>音乐律动</td>
+<td>在「音乐」播放内置曲目，或从系统文件选择器导入音频。可收藏曲目，切换单曲循环、列表播放或列表循环。</td>
+</tr>
+<tr>
+<td>麦克风律动</td>
+<td>在「麦克风」选择手机麦克风并主动开始收音；兼容设备也可选择控制器麦克风。需要留存时，可将手机收音命名并保存到音乐列表。</td>
+</tr>
+<tr>
+<td>定时计划</td>
+<td>点右上角定时图标，选择关灯、开灯、音乐或模式并添加计划。执行时请保持
+App 在前台并连接灯带。</td>
+</tr>
+<tr>
+<td>灯带设置</td>
+<td>在「设置 → 灯带设置」查看当前控制器支持的选项。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="常见问题">常见问题</h2>
+<p><strong>找不到设备或连接失败</strong></p>
+<p>检查灯带是否通电、iPhone 蓝牙是否开启，以及「设置 → 隐私与安全性 →
+蓝牙」是否允许本 App 访问。将手机靠近控制器。如果控制器正被另一款灯控
+App 占用，先在那款 App 断开，再重新扫描。设备能被扫描到也不一定支持本
+App 的协议。</p>
+<p><strong>音乐能播放，灯带不跟随</strong></p>
+<p>确认当前连接的是要控制的灯带，先用「调色」检查蓝牙控制是否正常。不同控制器的律动动画、亮起范围和响应速度可能不同。使用手机麦克风时，需授予麦克风权限并点「开始收音」。</p>
+<p><strong>定时计划没有执行</strong></p>
+<p>检查日期、时间和重复设置，并确认到点时 App
+处于前台、灯带在线。锁屏、切到后台、强退 App
+或设备断开期间，无法保证按时执行。</p>
+<p><strong>如何删除导入音乐或录音</strong></p>
+<p>在音乐列表或收藏音乐中，对对应的导入音频或录音向左滑，选择「删除」。App
+内删除不会删除系统「文件」中原有的导入来源。</p>
+<h2 id="联系支持">联系支持</h2>
+<p>开发者：jerry.jiang</p>
+<p>联系邮箱：<a
+href="mailto:jbiaojerry@gmail.com"><span>jbiaojerry@gmail.com</span></a></p>
+<p>反馈时请注明 App 版本、iPhone 型号、iOS
+版本、控制器型号、遇到的问题和可复现步骤。必要时可提供截图或短视频；若自行复制调试日志，请先遮盖不希望共享的设备名称、标识和文件信息。请勿通过反馈发送密码、验证码、证件或银行资料。</p>
+</main></html>
